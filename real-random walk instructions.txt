@@ -1,0 +1,5 @@
+real-random walk
+
+use qiskit to get "real-random" results from a quantum computer.
+set y-axis. (1D) also set 2D space with y- and t-axis. 
+start from y=0 at t=0. move randomly +1 or -1 along the y-axis, record the action in both 1D and 2D space.
